@@ -1,7 +1,7 @@
 import random
 
-#create wordlists
-with open("/Users/niko1/Documents/Python/games/wordle_words/possible_words.txt", "r") as f:
+#create wordlist
+with open("possible_words.txt", "r") as f:
     lines = f.readlines()
     lines = [line.strip().upper() for line in lines]
 
